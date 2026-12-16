@@ -1,9 +1,9 @@
 {
-  "source_rows": 97911,
-  "periods": 21,
-  "unique_hts10": 7389,
+  "source_rows": 103877,
+  "periods": 22,
+  "unique_hts10": 7476,
   "duplicate_period_hts10": 0,
   "missing_description": 0,
-  "total_imports_usd": 67518742116,
+  "total_imports_usd": 71240434863,
   "warning": "Discrete surcharge classification and observed Census duties are distinct measures; conditional eligibility requires entry-level evidence, and movements are descriptive rather than causal estimates."
 }

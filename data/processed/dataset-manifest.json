@@ -3,13 +3,13 @@
   "granularity": "month × country × HTSUS10",
   "country_code": "3510",
   "first_period": "2025-01",
-  "latest_period": "2026-09",
-  "rows": 97911,
-  "unique_htsus10": 7389,
-  "generated_at": "2026-11-09T22:25:43.903163+00:00",
+  "latest_period": "2026-10",
+  "rows": 103877,
+  "unique_htsus10": 7476,
+  "generated_at": "2026-12-16T04:51:50.347094+00:00",
   "census": {
     "endpoint": "https://api.census.gov/data/timeseries/intltrade/imports/hs",
-    "sha256": "53610dc3d69a52f72a02bc9b9c81bdc585acad878507007040fd3e1a14486765"
+    "sha256": "32444afd2122babd38d188db3676dfaac2b3a214f18b12d6e4bc6471ba895faf"
   },
   "yale": {
     "repository": "https://github.com/Budget-Lab-Yale/tariff-rate-tracker",
